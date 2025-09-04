@@ -1,0 +1,90 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  z-index: 1;
+  /* background-color: rgba(48, 48, 48, 0.493); */
+  /* background-color: red; */
+
+  display: flex;
+  justify-content: center !important;
+  align-items: center !important;
+
+  display: none;
+}
+
+.settingsContainer {
+  border: 1px solid var(--color4);
+  /* width: 100px; */
+  /* height: 100px; */
+  width: fit-content;
+  height: fit-content;
+
+  /* position: fixed; */
+  /* left: 50%; */
+  /* top: 50%; */
+  /* transform: translateX(-50%) translateY(-50%); */
+
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0px 0px 20px rgb(36, 36, 36);
+  /* padding-top: 30px; */
+  
+  opacity: 0;
+  transition: opacity 0.3s, transform 0.3s;  
+}
+
+.close-container {
+  /* border: 1px solid gold; */
+  display: flex;
+  justify-content: flex-end;
+}
+
+.closeBtn {
+  font-size: 0.7rem;
+  padding: 5px;
+}
+
+.toggle-switch-container {
+  flex-direction: column;
+  gap: 10px;
+}
+
+.toggle-switch {
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.theme-container {
+  color: var(--color9);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;  
+}
+
+.colorSector {
+  -webkit-appearance: none;
+  appearance: none;
+  border: none;
+  outline: none;
+
+  /* border: 1px solid var(--color9); */
+  width: 40px;
+  height: 20px;
+  /* border-radius: 20px; */
+}
+
+
+
+.open{
+    transform: scale(1.05);
+    opacity: 1;
+}
+
+.close{
+    transform: scale(1.00);
+    opacity: 0;
+}

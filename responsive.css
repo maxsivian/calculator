@@ -1,0 +1,50 @@
+@media screen and (max-width: 1240px) {
+  .container {
+    flex-direction: column;
+    /* gap: 10px; */ 
+    align-items: center;
+    min-height: 100vh;
+    height: auto;
+  }
+  .calculator-container {
+    width: 95vw;
+    height: 90vh;
+    min-width: 300px; 
+    resize: none; 
+  } 
+  #history-container {
+    width: 90vw;
+    margin-bottom: 20px;
+    max-height: 500px;
+  }
+}
+
+@media screen and (max-width: 700px) {
+  .button-text {
+    font-size: 16px;
+  }
+  /* #Screen {  
+    font-size: 250%;
+  } */
+}
+  
+@media screen and (max-width: 570px) {
+  .button-text {
+    font-size: 10px;
+  } 
+  /* #Screen {
+    font-size: 200%;
+  } */
+  #history-container {
+    min-width: 300px;
+  }
+  .toggle-switch span{ 
+    font-size: 10px;  
+  }
+}
+
+@media screen and (max-width: 450px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+}
